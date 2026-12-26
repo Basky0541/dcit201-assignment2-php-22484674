@@ -48,7 +48,31 @@ be added through validated methods.
 
 ## Question 2: Inheritance
 
-To be completed.
+### Description
+This question demonstrates inheritance using four classes:
+Product, FoodItem, ElectronicItem, and SmartPhone.
+
+### How to Run
+cd q2-inheritance
+php index.php
+
+### Explanation
+SmartPhone can access $this->name because name is protected
+in the Product class.
+
+SmartPhone cannot directly access $this->sku because sku
+is private to the Product class.
+
+The getSku() method is final, meaning subclasses cannot
+override it.
+
+### Testing Results
+- Four product summaries displayed successfully.
+- Expired food correctly identified.
+- Unexpired food correctly identified.
+- Smartphone discount reduced GHS 2,500 to GHS 2,250.
+- SmartPhone instanceof Product returned true.
+- Direct parent class returned ElectronicItem.
 
 ## Question 3: Polymorphism
 
