@@ -76,7 +76,48 @@ override it.
 
 ## Question 3: Polymorphism
 
-To be completed.
+### Description
+
+This question demonstrates polymorphism using a PaymentMethod
+interface and four payment classes:
+
+1. MobileMoney
+2. CardPayment
+3. CashPayment
+4. BankTransfer
+
+### How to Run
+
+cd q3-polymorphism
+php index.php
+
+### Explanation
+
+The checkout() function accepts any object implementing
+the PaymentMethod interface.
+
+Each payment class implements getName() and getFee()
+differently.
+
+Therefore, checkout() produces different results
+without changing its code or checking the object's class.
+
+To support a new payment type such as GiftVoucher,
+I would create a new class implementing PaymentMethod
+and provide its getName() and getFee() methods.
+
+I would not need to modify the checkout() function.
+
+### Testing Results
+
+Mobile Money Fee: GHS 2.00
+Card Payment Fee: GHS 5.00
+Cash Payment Fee: GHS 0.00
+Bank Transfer Fee: GHS 3.50
+
+Total Transaction Fees: GHS 10.50
+
+Invalid mobile money phone number was successfully rejected.
 
 ## Question 4: Abstraction
 
