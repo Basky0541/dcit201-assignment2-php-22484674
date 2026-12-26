@@ -121,8 +121,56 @@ Invalid mobile money phone number was successfully rejected.
 
 ## Question 4: Abstraction
 
-To be completed.
+### Description
 
+This question demonstrates abstraction by exporting student
+lab scores into CSV and Markdown formats.
+
+The program uses:
+- Exportable interface
+- Timestampable trait
+- ReportExporter abstract class
+- CsvExporter class
+- MarkdownExporter class
+
+### How to Run
+
+cd q4-abstraction
+php index.php
+
+### Explanation
+
+The export() method is final because it controls the
+report-generation process and should not be overridden
+by subclasses.
+
+The formatHeader() and formatRow() methods are abstract
+because CSV and Markdown require different formatting.
+
+The Exportable interface defines the methods that
+exporters must implement.
+
+The ReportExporter abstract class provides the common
+report-generation process.
+
+The Timestampable trait provides reusable functionality
+for adding generation dates to reports.
+
+### Testing Results
+
+- Three student records exported successfully.
+- CSV report generated.
+- Markdown report generated.
+- Total Records: 3
+- Generation Date: 2026-12-26
+- Both report files saved successfully.
+- Abstract class instantiation correctly rejected.
+
+### Generated Files
+
+q4-abstraction/output/student_scores.csv
+
+q4-abstraction/output/student_scores.md
 ## AI Usage Declaration
 
 I used Microsoft Copilot to explain PHP concepts,
