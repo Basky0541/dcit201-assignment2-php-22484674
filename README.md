@@ -304,10 +304,9 @@ Abstract Class Rejected: Cannot instantiate abstract class ReportExporter
 ```
 ## AI Usage Declaration
 
-I used Microsoft Copilot to explain PHP concepts,
-assist with debugging, correct code errors, and guide
+I used Microsoft Copilot to explain PHP concepts
 the testing process.
 
 ## GitHub Repository
 
-Repository link: To be added.
+[Repository link: To be added.](https://github.com/Basky0541/dcit201-assignment2-php-22484674.git)
